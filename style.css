@@ -1,0 +1,456 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none; 
+    border:none;
+    text-decoration: none;
+    font-family: "Raleway",sans-serif;
+}
+body{
+    align-items: center;       
+    scroll-behavior: smooth;
+}
+
+header{
+    display: flex;
+    position:fixed;
+    top: 0; left: 0; right: 0;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background-color: #01223ca4;
+    
+}
+header .logo{
+    font-size: 2rem;
+    font-family: "Playwrite AU NSW", cursive;
+    margin: 0;
+    padding: 10px;
+    font-weight: 600;
+    color: aliceblue;
+}
+header .logo span{
+    color: #00e7d4;
+    font-family: "Playwrite AU NSW", cursive;
+    font-weight: 700;
+}
+header nav a{
+    width: max-content;
+    font-size: 22px;
+    font-family: "Orbitron", sans-serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+    display: inline-block;
+    color: rgb(255, 255, 255);
+    padding: 0rem 1rem;
+    margin: 1rem 0.4rem;
+    word-spacing: 4px;
+    position: relative;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+header nav a:hover{
+    color: white;
+    letter-spacing: 2px;    
+}
+ header nav a:not(.work-btn)::after{
+    content:"";
+    position: absolute;
+    bottom: -4px;
+    width: 100%;
+    height: 3px;
+    left: 0;
+    background-color: #00e7d4;
+    transition: 0.3s ease-in-out;
+    transform: scale(0);
+}
+header nav a:not(.work-btn):hover::after{
+    transform: scale(1);
+    behavior: smooth;
+} 
+.home{
+    display: flex;
+    position:relative;
+    align-items: center;
+    background-image:url(back\ \(1\).jpg) ;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    min-height: 100vh;
+    height: 100vh;
+    width: 100%;
+    z-index: 1;
+}
+.home img{
+    width: 100%;
+    max-width: 450px;
+    height: 430px;
+    padding-top: 10px;
+
+}
+.home .content{
+    max-width: 50rem;
+}
+.home .content h1{
+    font-size: 40px;
+    font-family: "Orbitron", sans-serif;
+    color: white;
+    padding-left: 8px;
+    margin-top: 40px;
+}
+.home .content h2{
+    font-size: 30px;
+    font-family: "Orbitron", sans-serif;
+    color: white;
+    margin:8px;
+    margin-top: 16px;
+}
+.home .content h2 span{
+    font-size: 28px;
+    font-family: "Orbitron", sans-serif;
+    margin-right: 6px;
+    color: #01d6c4;
+}
+.home .content p{
+    font-size: 25px;
+    color: white;
+    margin-top: 10px;
+    padding: 8px;
+}
+.home .content .work-btn{
+    color: white;
+    display: block;
+    position: relative;
+    align-items: center;
+    top: 0;left: 0; right: 70%;
+    border: 2px solid #ffffff;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 6px 30px;
+    margin-left: 50px;
+    margin-top: 50px;
+    transition: 0.4s ease-in-out;
+}
+.home .content .work-btn:hover{
+    color: rgb(243, 243, 243);
+    background-color: #01d0bf;
+    border: 2px solid #01d0bf;
+}
+.services{
+    background-color: #00163D;
+    align-items: center;
+    text-align: center;
+    padding: 3rem; 
+}
+.services h2{
+    font-size: 50px;
+    font-family: "Orbitron", sans-serif;
+    font-weight: 600;
+    text-align: center;
+    color: white;
+    margin-bottom:2rem;
+    letter-spacing: 2;
+    
+}
+.services h2 span{
+    color: #00e7d4;
+    font-family: "Orbitron", sans-serif;
+}
+.services .container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin: 20px;
+}
+.services .container .card{
+    width: 320px;
+    height: 270px;
+    color: white;
+    padding:0 5px;
+    border:1px solid #003054;
+    border-radius: 8px;
+    background-color: #003054;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.35);
+    transition: transform 0.3s;
+    transition: box-shadow 0.3s;
+}
+.services .container .card:hover{
+   box-shadow: 0 6px 15px #00cab995;
+    transform: translateY(-5px);
+}
+.card img{
+    width: 3.9rem;
+    height: 3.8rem;
+    margin-top: 8px;
+    margin-bottom: 0.9rem;
+}
+.card h3{
+    font-size: 30px;
+    margin-bottom: 0.8rem;
+}
+.card p{
+    font-size: 18px;
+    line-height: 1.5;
+}
+.pricings{
+    background-color: #00163D;
+
+}
+.pricings::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.pricings h2{
+    font-size: 50px;
+    font-family: "Orbitron", sans-serif;
+    font-weight: 600;
+    text-align: center;
+    color: white;
+    margin-bottom:2rem;
+    letter-spacing: 2;
+    
+}
+.pricings h2 span{
+    color: #00e7d4;
+    font-family: "Orbitron", sans-serif;
+}
+.columns{
+    float: left;
+    width: 33.3%;
+    padding: 10px;
+}
+.price{
+    list-style-type: none;
+    border: 1px solid #003054;
+    background-color: #003054;
+    box-shadow: 0 4px 12px 6px rgba(0,0,0,0.35);
+    padding: 0;
+    margin: 0; 
+    transition: 0.3s ease;
+}
+.price:hover{
+    box-shadow: 0 4px 12px 0 #00cab995;
+    transform: translateY(-8px);
+}
+.price .heading{
+    background-color: #01d6c4;
+    color:rgb(255, 255, 255);
+    font-size: 38px;
+    font-weight: 700;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.price li{
+    padding: 20px;
+    color: white;
+    border-bottom: 2px solid white;
+    text-align: center;
+}
+.price .grey{
+    background-color:#000000b4;
+    font-size: 26px;
+    font-weight: 600;
+       
+}
+.price li a{
+    background-color: rgb(140, 210, 0);
+    font-size: 22px;
+    font-weight: 600;
+    color: white;
+    padding: 8px 38px;
+}
+.about{
+    background-color: #00163D;
+    padding: 4rem;
+    align-items: center;
+    text-align: center;
+}
+.about h2{
+    font-size: 50px;
+    font-family: "Orbitron", sans-serif;
+    font-weight: 600;
+    text-align: center;
+    color: white;
+    margin-bottom:4rem;
+    letter-spacing: 2;
+    
+}
+.about h2 span{
+    color: #00e7d4;
+    font-family: "Orbitron", sans-serif;
+}
+.abort {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+.abort h3{
+    float: left;
+    color: white;
+    padding: 8px;
+    padding-bottom: 24px;
+    font-size: 32px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serifk;
+}
+.abort h3 span{
+    color: #00e7d4;
+}
+.abort p{
+    font-size: 26px;
+    color: white;
+    text-align: center;
+}
+.abort p span{
+    color: #00e7d4;
+    font-weight: 600;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 28px;
+}
+.about-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-right {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+.stat {
+  text-align: center;
+  color: white;
+}
+
+.stat img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+  filter: brightness(0) saturate(100%) invert(57%) sepia(98%) saturate(361%) hue-rotate(29deg) brightness(103%) contrast(102%);
+  /* makes icon greenish */
+}
+
+.stat h3 {
+  font-size: 28px;
+  color: #00e7d4;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.stat p {
+  font-size: 24px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: #ccc;
+  
+}
+
+.clients{
+    background-color: #00163D;
+    align-items: center;
+    text-align: center;
+    
+}
+.clients h4{
+    padding: 12px;
+    font-size: 50px;
+    font-family: "Orbitron",sans-serif;
+    font-weight: 600;
+    color: white;
+    padding:25px 0;
+
+}
+.clients h4 span{
+    font-family: "Orbitron",sans-serif;
+    font-weight: 600;
+    color: #00e7d4;
+
+}
+.clients div{
+    width: 100%;
+    height: 90px;
+    margin-top: 3.2rem;
+    background-color: rgb(221, 221, 221);
+}
+.clients div img{
+    width: 175px;
+    height: 70px;
+    margin-right: 58px;
+    margin-left: 0;
+    padding-top: 16px;
+    filter: grayscale(100%);
+    transition: 0.3s ease;
+    cursor: pointer;
+    
+}
+.clients div img:hover{
+    transform: scale(1.1);
+    filter: none;
+}
+.clients div img:last-child{
+    margin-right: 0;
+}
+footer{
+    background-color:#003054;
+}
+.contain-box{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    background-color:#003054;
+    padding-left: 0.8rem;
+    padding-bottom: 10px;
+        border-bottom: 1px solid gray;
+
+}
+.contain-box .box{
+    flex: 1 1 200px;
+}
+.contain-box .box h3{
+    font-size: 30px;
+    color: #ffffff;
+    padding: 1.2rem 0;
+    
+}
+.contain-box .box a{
+    display: block;
+    color: white;
+    font-size: 19px;
+    padding: 0.7rem 0;
+}
+.contain-box .box a:hover{
+    color: #00e7d4;
+    text-decoration: underline;
+}
+.contain-box .box a:active{
+    color: rgb(140, 210, 0);
+    text-decoration: none;
+}
+.contain-box h2{
+    font-size: 40px;
+    color: white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 800;
+}
+.contain-box h2 #blue{
+    color: #00e7d4;
+}
+.contain-box h2 #green{
+    color: rgb(140, 210, 0);
+}
+footer p{
+    padding: 12px;
+    text-align: center;
+    font-size: 24px;
+    color: #ffffff;
+    letter-spacing: 1.2;
+    font-weight: 500;
+}
+footer p .tag{
+     font-family: "Playwrite AU NSW", cursive;
+}
+footer p .tag span{
+    color: #00e7d4;
+     font-family: "Playwrite AU NSW", cursive;
+}

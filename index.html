@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playwrite+AU+NSW:wght@100..400&family=Press+Start+2P&family=Rajdhani:wght@300;400;500;600;700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&family=Playwrite+AU+NSW:wght@100..400&family=Press+Start+2P&family=Rajdhani:wght@300;400;500;600;700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&family=Playwrite+AU+NSW:wght@100..400&family=Press+Start+2P&family=Rajdhani:wght@300;400;500;600;700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<title>Document</title>
+</head>
+<body>
+    <header>
+          <h2 class="logo">Gramp<span>ly</span></h2>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div>
+        <button class="login-btn" onclick="openModal()">Log In</button>
+        <div id="login-model" class="model">
+            <!-- TThe MOdel -->
+            <div class="model-content">
+               <span class="close" onclick="closeModal()">&times;</span>
+                   <!-- form -->
+                    <form action= "/your-login-handler" method="POST">
+                        <!-- Email -->
+               <label><strong>Email</strong></label>
+               <input type="text" name="email" placeholder="Enter an Email" required>
+                 <!--Password  -->
+               <label><strong>Password</strong></label>
+               <input type="password" name="passcode" placeholder="Enter a Password" required>
+
+               <button type="submit">Log In</button>
+               <button type="button" class="cancel-btn" onclick="closeModal()">Cancel</button>
+            </form>
+            </div>
+        </div>
+            
+    </header>
+    <section class="home">
+        <div class="content">
+            <h1>We Create Brands, Products & Digital Experiences That Connect</h1>
+<p>We are a design studio specializing in brand identity, product design, and intuitive UI/UX — shaping ideas into visual stories that perform.</p>
+            <br>
+           <h2>We Are — <span class="auto-type"></span></h2>
+        <button type="button" id="#home" class="work-btn">Let's Work Together</button>
+        </div>
+                <img src="Website Creator-amico.svg" alt="">
+
+    </section>
+    <!--Home Section ends  -->
+
+    <!--Services Section  -->
+
+    <section class="services">
+    <h2>Our <span>Services</span></h2>
+    <div class="container">
+        <div class="card">
+            <img src="brand creation.png" alt="">
+            <h3>Brand Creation</h3>
+            <p>We craft unique brand identities that tell your story, connect with your audience, and leave a lasting impression across all platforms.</p>
+        </div>  
+        <div class="card" data-aos="flip-up" data-aos-delay="200">
+            <img src="product design.png" alt="">
+            <h3>Product Design</h3>
+            <p>We create stunning, user-centric products that solve real challenges, delight every user touchpoint, and drive brands to market leadership.</p>
+        </div>
+        <div class="card" data-aos="flip-up" data-aos-delay="300">
+            <img src="uiux design.png" alt="">
+            <h3>UI/UX Design</h3>
+        <p>We craft smooth, intuitive user experiences that make every interaction feel easy, engaging, and meaningful across all devices.</p>
+        </div>
+        <div class="card" data-aos="flip-up" data-aos-delay="400">
+            <img src="web design.png" alt="">
+            <h3>Web Design</h3>
+        <p>We build modern, responsive websites that blend style and usability—built to impress and perform on every screen.</p>
+        </div>
+        <div class="card" data-aos="flip-up" data-aos-delay="500">
+            <img src="app design.png" alt="">
+            <h3>App Design</h3>
+        <p>We design sleek, user-friendly mobile apps that are functional, fast, and built to engage users from the first tap.</p>
+        </div>
+        <div class="card" data-aos="flip-up" data-aos-delay="400">
+            <img src="graphic design.png" alt="">
+            <h3>Graphics Design</h3>
+        <p>We design sleek, user-friendly mobile apps that are functional, fast, and built to engage users from the first tap.</p>
+        </div>
+    </div>
+        
+    </section>
+<!-- Services section end here -->
+
+ <!-- Pricing Section starts here -->
+<section class="pricings">
+    
+    <h2><span>Pricing</span> Tiers</h2>
+ <div class="columns">
+    <ul class="price">
+        <li class="heading">Lite</li>
+        <li class="grey">$250</li>
+        <li>Basic 5-Page Website</li>
+        <li>Mobile App (3-5 screens)</li>
+        <li>Basic Logo Design</li>
+        <li><a href="#subscribe">Subscribe</a></li>
+    </ul>
+ </div>
+
+ <div class="columns">
+    <ul class="price">
+        <li class="heading" style= "background-color: #8cd200; color: white; border: 1px soild rgb(140, 210, 0);">Plus</li>
+        <li class="grey">$649</li>
+        <li>Clean UI/UX design (app + site)</li>
+        <li>Website (up to 5 pages)</li>
+        <li>Mobile App (5-8 screens)</li>
+        <li> Andvanced Graphics Set</li>
+        <li>Logo with 2 designs concepts</li>
+        <li><a href="#subscribe">Subscribe</a></li>
+    </ul>
+ </div>
+
+ <div class="columns">
+    <ul class="price">
+        <li class="heading">Enterprise</li>
+        <li class="grey">$959</li>
+        <li>In-depth UI/UX (research, wireframes, prototype)</li>
+        <li>Custom website (multi-section, animations)</li>
+        <li> Complete app UI design (10+ screens, high fidelity)</li>
+        <li>Elegant graphics & branded illustrations</li>
+        <li>3 premium logo concepts + revisions</li>
+        <li> Brand style guide (typography, color palette, usage rules)</li>
+        <li><a href="#subscribe">Subscribe</a></li>
+    </ul>
+ </div>
+    
+</section>
+<hr>
+<section class="about">
+  <h2>About <span>Us</span></h2>
+  <div class="abort">
+    
+    <!-- Left content -->
+    <div class="about-left">
+      <h3>People + Trust + Product = <span>Gramply</span></h3><br>
+      <p>
+        At <span>Gramply</span>, we turn ideas into meaningful design experiences...
+        <br><br>
+        <span>“Design with purpose. Deliver with passion.”</span> — that’s the heart of everything we do.
+      </p>
+    </div>
+
+     <div class="about-right">
+      <div class="stat">
+        <img src="dollar-symbol.png" alt="">
+        <p><span>$5M+</span>  Gross Profit of 2024</p>
+      </div>
+      <div class="stat">
+        <img src="multiple-users-silhouette.png" alt="">
+        <p><span>120+</span>  Clients Across Countries</p>
+      </div>
+      <div class="stat">
+        <img src="deal.png" alt="">
+        
+        <p><span>1,128 </span> Employees All Over the Globe</p>
+      </div>
+      <div class="stat">
+        <img src="expertise.png" alt="">
+        <p><span>8+</span>  Years of Collective Experience</p>
+      </div>
+    </div>
+    
+
+  </div>
+  
+</section>
+<section class="clients">
+<h4>Our <span>Clients</span></h4>
+  <div>
+    <img src="Aesop (2).svg" alt="" title="Beauty Brand">
+    <img src="azumo.svg" alt="" title="Tech Company">
+    <img src="goto.svg" alt="" title="Indonesian Tech Giant">
+    <img src="maersky.svg" alt="" title="Fly By Maersk">
+    <img src="spanx (2).svg" alt="" title="SPANX">
+  </div>
+</section>
+<footer>
+<div class="contain-box">
+  <div class="box">
+    <h3>Features</h3>
+    <a href="#" onclick="return false">Brand Design</a>
+    <a href="#" onclick="return false">Product Design</a>
+    <a href="#" onclick="return false">Web Design</a>
+    <a href="#" onclick="return false">App Design</a>
+    <a href="#" onclick="return false">Logo Design</a>
+  </div>
+  <div class="box">
+    <h3>Explore</h3>
+    <a href="#" onclick="return false">Pricing</a>
+    <a href="#" onclick="return false">What's New</a>
+    <a href="#" onclick="return false">Blog</a>
+    <a href="#" onclick="return false">Docs</a>
+    <a href="#" onclick="return false">Integrations</a>
+  </div>
+  <div class="box">
+    <h3>Social</h3>
+    <a href="#" onclick="return false">LinkedIn</a>
+    <a href="#" onclick="return false">Instagram</a>
+    <a href="#" onclick="return false">Facebook</a>
+    <a href="#" onclick="return false">X (formerly Twitter)</a>
+    <a href="#" onclick="return false">Slack</a>
+
+  </div>
+  <div class="box">
+    <h3>Legal</h3>
+    <a href="#" onclick="return false">FAQ</a>
+    <a href="#" onclick="return false">Terms & Conditions</a>
+    <a href="#" onclick="return false">Privacy Policy</a>
+    <a href="#" onclick="return false">Legal Notice</a>
+  </div>
+  <br>
+  
+</div>
+
+<p>©2017 - 2025 <span class="tag">Gramp<span>ly</span></span>, Inc. All rights reserved. <span class="tag">Gramp<span>ly</span>®</span> is a Registered Trademark.</p>
+</footer>
+
+     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="login.js"></script>
+<script src="auto--type.js"></script>
+
+</body>
+</html>
+
+
+
+
